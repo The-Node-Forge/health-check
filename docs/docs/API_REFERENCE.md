@@ -1,42 +1,38 @@
 ---
 title: API Reference
-description: API parameters, returns, examples.
+description: Functions, options and reports.
 sidebar_position: 4
 ---
 
-### `functionName(param1, param2)`
+### `createHealthCheck(options)`
 
-Description of function.
+| Option         | Default                     | Description                                    |
+| -------------- | --------------------------- | ---------------------------------------------- |
+| `checks`       | `{}`                        | A function, or `{ check, critical, timeout }`. |
+| `timeout`      | `3000`                      | Default per-check timeout in ms.               |
+| `cacheTtl`     | `0`                         | Reuse a report for this many ms.               |
+| `exposeErrors` | `NODE_ENV !== 'production'` | Include error messages.                        |
+| `version`      |                             | Added to reports.                              |
 
-**Parameters:**
+Returns `run()`, `live()`, `ready()`, `probe(kind)`, `markShuttingDown()`,
+`shuttingDown`, `addCheck(name, check)` and `removeCheck(name)`.
 
-- `param1` - Type - Description
-- `param2` - Type - Description
+### Statuses
 
-**Returns:**
+- `up`: every check passed (200)
+- `degraded`: only non-critical checks failed (200)
+- `down`: a critical check failed, or readiness while shutting down (503)
 
-- Return Type - Description
+### Built-in checks
 
-**Examples:**
+- `httpCheck(url, { expectStatus, method, headers, fetch })`
+- `tcpCheck(host, port)`
 
-```js
-functionName(arg1, arg2);
-```
+### Handlers
 
-```js
-const { greet } = require('./packageName');
-
-console.log(greet('Charlie')); // Output: Hello, Charlie!
-```
-
-```js
-import React from 'react';
-import { greet } from './packageName';
-
-const Greeting: React.FC<{ name: string }> = ({ name }) => {
-  return <h1>{greet(name)}</h1>;
-};
-
-export default Greeting;
-
-```
+| Import                                 | Export                                  |
+| -------------------------------------- | --------------------------------------- |
+| `@the-node-forge/health-check/node`    | `healthRoutes`, `healthHandler`         |
+| `@the-node-forge/health-check/fastify` | `fastifyHealth`                         |
+| `@the-node-forge/health-check/koa`     | `koaHealth`                             |
+| `@the-node-forge/health-check/web`     | `healthResponse`, `handleHealthRequest` |
