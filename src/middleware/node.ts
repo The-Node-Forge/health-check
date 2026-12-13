@@ -4,15 +4,11 @@ import type { HealthCheck } from '../health.js';
 import type { ProbeKind } from '../types.js';
 import { HEADERS, isReadMethod, matchProbe, type RouteOptions } from './routes.js';
 
-const send = async (
-  health: HealthCheck,
-  kind: ProbeKind,
-  req: IncomingMessage,
-  res: ServerResponse,
-) => {
+const send = async (health: HealthCheck, kind: ProbeKind, res: ServerResponse) => {
   const { statusCode, body } = await health.probe(kind);
   res.writeHead(statusCode, HEADERS);
-  res.end(req.method === 'HEAD' ? undefined : JSON.stringify(body));
+  // node drops the body for HEAD requests itself
+  res.end(JSON.stringify(body));
 };
 
 /**
@@ -24,7 +20,7 @@ const send = async (
 export const healthHandler =
   (health: HealthCheck, kind: ProbeKind = 'health') =>
   (req: IncomingMessage, res: ServerResponse) =>
-    send(health, kind, req, res);
+    send(health, kind, res);
 
 /**
  * Middleware serving `/health`, `/health/live` and `/health/ready`. Other requests go to
@@ -43,7 +39,7 @@ export const healthRoutes =
     const kind = isReadMethod(req.method)
       ? matchProbe(req.url ?? '/', options.path)
       : undefined;
-    if (kind) return send(health, kind, req, res);
+    if (kind) return send(health, kind, res);
     if (next) return next();
     res.writeHead(404, HEADERS);
     res.end(JSON.stringify({ error: 'not found' }));
