@@ -11,12 +11,19 @@ export const HEADERS = {
 };
 
 /** Maps a request path to a probe, ignoring query strings and a trailing slash. */
+/** Removes trailing slashes without a regex, since paths come from requests. */
+export const trimSlashes = (value: string) => {
+  let end = value.length;
+  while (end > 0 && value[end - 1] === '/') end--;
+  return value.slice(0, end);
+};
+
 export const matchProbe = (
   pathname: string,
   base = '/health',
 ): ProbeKind | undefined => {
-  const clean = pathname.split('?')[0]!.replace(/\/+$/, '') || '/';
-  const root = base.replace(/\/+$/, '') || '';
+  const clean = trimSlashes(pathname.split('?')[0]!) || '/';
+  const root = trimSlashes(base);
   if (clean === (root || '/')) return 'health';
   if (clean === `${root}/live`) return 'live';
   if (clean === `${root}/ready`) return 'ready';

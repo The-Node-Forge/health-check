@@ -28,3 +28,13 @@ describe('matchProbe', () => {
     expect(matchProbe('/ready', '')).toBe('ready');
   });
 });
+
+describe('hostile paths', () => {
+  it('stays fast on paths full of slashes', () => {
+    const path = `/${'/'.repeat(100_000)}x`;
+    const start = performance.now();
+    expect(matchProbe(path)).toBeUndefined();
+    expect(matchProbe(`/health${'/'.repeat(100_000)}`)).toBe('health');
+    expect(performance.now() - start).toBeLessThan(100);
+  });
+});

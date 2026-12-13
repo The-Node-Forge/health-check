@@ -1,6 +1,6 @@
 import type { HealthCheck } from '../health.js';
 import type { ProbeKind } from '../types.js';
-import { HEADERS, type RouteOptions } from './routes.js';
+import { HEADERS, trimSlashes, type RouteOptions } from './routes.js';
 
 export interface FastifyReply {
   code(statusCode: number): FastifyReply;
@@ -22,7 +22,7 @@ export interface FastifyInstance {
  * app.register(fastifyHealth(health));
  */
 export const fastifyHealth = (health: HealthCheck, options: RouteOptions = {}) => {
-  const base = (options.path ?? '/health').replace(/\/+$/, '');
+  const base = trimSlashes(options.path ?? '/health');
   return async (fastify: FastifyInstance) => {
     const route = (path: string, kind: ProbeKind) =>
       fastify.get(path, async (_req, reply) => {
