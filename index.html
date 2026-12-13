@@ -1,0 +1,163 @@
+<!doctype html>
+<html lang="en" dir="ltr" class="plugin-pages plugin-id-default" data-has-hydrated="false">
+<head>
+<meta charset="UTF-8">
+<meta name="generator" content="Docusaurus v3.10.2">
+<title data-rh="true">health-check</title><meta data-rh="true" name="viewport" content="width=device-width,initial-scale=1"><meta data-rh="true" name="twitter:card" content="summary_large_image"><meta data-rh="true" property="og:image" content="https://the-node-forge.github.io/health-check/img/theNodeForge.png"><meta data-rh="true" name="twitter:image" content="https://the-node-forge.github.io/health-check/img/theNodeForge.png"><meta data-rh="true" property="og:url" content="https://the-node-forge.github.io/health-check/"><meta data-rh="true" property="og:locale" content="en"><meta data-rh="true" name="docusaurus_locale" content="en"><meta data-rh="true" name="docusaurus_tag" content="default"><meta data-rh="true" name="docsearch:language" content="en"><meta data-rh="true" name="docsearch:docusaurus_tag" content="default"><meta data-rh="true" property="og:title" content="health-check"><meta data-rh="true" name="description" content="A fully-configured TypeScript NPM package template with built-in CI/CD, automated tests, ESLint, Prettier, and Docusaurus documentation. Get started quickly with best practices for package development"><meta data-rh="true" property="og:description" content="A fully-configured TypeScript NPM package template with built-in CI/CD, automated tests, ESLint, Prettier, and Docusaurus documentation. Get started quickly with best practices for package development"><link data-rh="true" rel="icon" href="/health-check/img/favicon.ico"><link data-rh="true" rel="canonical" href="https://the-node-forge.github.io/health-check/"><link data-rh="true" rel="alternate" href="https://the-node-forge.github.io/health-check/" hreflang="en"><link data-rh="true" rel="alternate" href="https://the-node-forge.github.io/health-check/" hreflang="x-default"><script data-rh="true">function insertBanner(){var n=document.createElement("div");n.id="__docusaurus-base-url-issue-banner-container";n.innerHTML='\n<div id="__docusaurus-base-url-issue-banner" style="border: thick solid red; background-color: rgb(255, 230, 179); margin: 20px; padding: 20px; font-size: 20px;">\n   <p style="font-weight: bold; font-size: 30px;">Your Docusaurus site did not load properly.</p>\n   <p>A very common reason is a wrong site <a href="https://docusaurus.io/docs/docusaurus.config.js/#baseUrl" style="font-weight: bold;">baseUrl configuration</a>.</p>\n   <p>Current configured baseUrl = <span style="font-weight: bold; color: red;">/health-check/</span> </p>\n   <p>We suggest trying baseUrl = <span id="__docusaurus-base-url-issue-banner-suggestion-container" style="font-weight: bold; color: green;"></span></p>\n</div>\n',document.body.prepend(n);var e=document.getElementById("__docusaurus-base-url-issue-banner-suggestion-container"),s=window.location.pathname,o="/"===s.substr(-1)?s:s+"/";e.textContent=o}document.addEventListener("DOMContentLoaded",function(){void 0===window.docusaurus&&insertBanner()})</script><link rel="stylesheet" href="/health-check/assets/css/styles.099a7919.css">
+<script src="/health-check/assets/js/runtime~main.a45c07b4.js" defer="defer"></script>
+<script src="/health-check/assets/js/main.bda2abdc.js" defer="defer"></script>
+</head>
+<body>
+<svg style="display: none;"><defs>
+<symbol id="theme-svg-external-link" viewBox="0 0 24 24"><path fill="currentColor" d="M21 13v10h-21v-19h12v2h-10v15h17v-8h2zm3-12h-10.988l4.035 4-6.977 7.07 2.828 2.828 6.977-7.07 4.125 4.172v-11z"/></symbol>
+</defs></svg>
+<script>!function(){var t=function(){try{return new URLSearchParams(window.location.search).get("docusaurus-theme")}catch(t){}}()||function(){try{return window.localStorage.getItem("theme")}catch(t){}}();document.documentElement.setAttribute("data-theme",t||"light"),document.documentElement.setAttribute("data-theme-choice",t||"light")}(),function(){try{const c=new URLSearchParams(window.location.search).entries();for(var[t,e]of c)if(t.startsWith("docusaurus-data-")){var a=t.replace("docusaurus-data-","data-");document.documentElement.setAttribute(a,e)}}catch(t){}}()</script><div id="__docusaurus"><link rel="preload" as="image" href="/health-check/img/theNodeForge.png"><link rel="preload" as="image" href="https://img.shields.io/npm/v/@the-node-forge/health-check.svg"><link rel="preload" as="image" href="https://github.com/The-Node-Forge/health-check/actions/workflows/ci.yaml/badge.svg"><link rel="preload" as="image" href="https://img.shields.io/badge/License-MIT-yellow.svg"><div role="region" aria-label="Skip to main content"><a class="skipToContent_fXgn" href="#__docusaurus_skipToContent_fallback">Skip to main content</a></div><nav aria-label="Main" class="theme-layout-navbar navbar navbar--fixed-top"><div class="navbar__inner"><div class="theme-layout-navbar-left navbar__items"><button aria-label="Toggle navigation bar" aria-expanded="false" class="navbar__toggle clean-btn" type="button"><svg width="30" height="30" viewBox="0 0 30 30" aria-hidden="true"><path stroke="currentColor" stroke-linecap="round" stroke-miterlimit="10" stroke-width="2" d="M4 7h22M4 15h22M4 23h22"></path></svg></button><a class="navbar__brand" href="/health-check/"><div class="navbar__logo"><img src="/health-check/img/theNodeForge.png" alt="The Node Forge Logo" class="themedComponent_mlkZ themedComponent--light_NVdE"><img src="/health-check/img/theNodeForge.png" alt="The Node Forge Logo" class="themedComponent_mlkZ themedComponent--dark_xIcU"></div><b class="navbar__title text--truncate">health-check</b></a><a class="navbar__item navbar__link" href="/health-check/docs/intro">Docs</a><a class="navbar__item navbar__link" href="/health-check/docs/api">API</a></div><div class="theme-layout-navbar-right navbar__items navbar__items--right"><a href="https://github.com/The-Node-Forge/health-check" target="_blank" rel="noopener noreferrer" class="navbar__item navbar__link">GitHub<svg width="13.5" height="13.5" aria-label="(opens in new tab)" class="iconExternalLink_nPIU"><use href="#theme-svg-external-link"></use></svg></a><div class="toggle_vylO colorModeToggle_DEke"><button class="clean-btn toggleButton_gllP toggleButtonDisabled_aARS" type="button" disabled="" title="system mode" aria-label="Switch between dark and light mode (currently system mode)"><svg viewBox="0 0 24 24" width="24" height="24" aria-hidden="true" class="toggleIcon_g3eP lightToggleIcon_pyhR"><path fill="currentColor" d="M12,9c1.65,0,3,1.35,3,3s-1.35,3-3,3s-3-1.35-3-3S10.35,9,12,9 M12,7c-2.76,0-5,2.24-5,5s2.24,5,5,5s5-2.24,5-5 S14.76,7,12,7L12,7z M2,13l2,0c0.55,0,1-0.45,1-1s-0.45-1-1-1l-2,0c-0.55,0-1,0.45-1,1S1.45,13,2,13z M20,13l2,0c0.55,0,1-0.45,1-1 s-0.45-1-1-1l-2,0c-0.55,0-1,0.45-1,1S19.45,13,20,13z M11,2v2c0,0.55,0.45,1,1,1s1-0.45,1-1V2c0-0.55-0.45-1-1-1S11,1.45,11,2z M11,20v2c0,0.55,0.45,1,1,1s1-0.45,1-1v-2c0-0.55-0.45-1-1-1C11.45,19,11,19.45,11,20z M5.99,4.58c-0.39-0.39-1.03-0.39-1.41,0 c-0.39,0.39-0.39,1.03,0,1.41l1.06,1.06c0.39,0.39,1.03,0.39,1.41,0s0.39-1.03,0-1.41L5.99,4.58z M18.36,16.95 c-0.39-0.39-1.03-0.39-1.41,0c-0.39,0.39-0.39,1.03,0,1.41l1.06,1.06c0.39,0.39,1.03,0.39,1.41,0c0.39-0.39,0.39-1.03,0-1.41 L18.36,16.95z M19.42,5.99c0.39-0.39,0.39-1.03,0-1.41c-0.39-0.39-1.03-0.39-1.41,0l-1.06,1.06c-0.39,0.39-0.39,1.03,0,1.41 s1.03,0.39,1.41,0L19.42,5.99z M7.05,18.36c0.39-0.39,0.39-1.03,0-1.41c-0.39-0.39-1.03-0.39-1.41,0l-1.06,1.06 c-0.39,0.39-0.39,1.03,0,1.41s1.03,0.39,1.41,0L7.05,18.36z"></path></svg><svg viewBox="0 0 24 24" width="24" height="24" aria-hidden="true" class="toggleIcon_g3eP darkToggleIcon_wfgR"><path fill="currentColor" d="M9.37,5.51C9.19,6.15,9.1,6.82,9.1,7.5c0,4.08,3.32,7.4,7.4,7.4c0.68,0,1.35-0.09,1.99-0.27C17.45,17.19,14.93,19,12,19 c-3.86,0-7-3.14-7-7C5,9.07,6.81,6.55,9.37,5.51z M12,3c-4.97,0-9,4.03-9,9s4.03,9,9,9s9-4.03,9-9c0-0.46-0.04-0.92-0.1-1.36 c-0.98,1.37-2.58,2.26-4.4,2.26c-2.98,0-5.4-2.42-5.4-5.4c0-1.81,0.89-3.42,2.26-4.4C12.92,3.04,12.46,3,12,3L12,3z"></path></svg><svg viewBox="0 0 24 24" width="24" height="24" aria-hidden="true" class="toggleIcon_g3eP systemToggleIcon_QzmC"><path fill="currentColor" d="m12 21c4.971 0 9-4.029 9-9s-4.029-9-9-9-9 4.029-9 9 4.029 9 9 9zm4.95-13.95c1.313 1.313 2.05 3.093 2.05 4.95s-0.738 3.637-2.05 4.95c-1.313 1.313-3.093 2.05-4.95 2.05v-14c1.857 0 3.637 0.737 4.95 2.05z"></path></svg></button></div><div class="navbarSearchContainer_Bca1"></div></div></div><div role="presentation" class="navbar-sidebar__backdrop"></div></nav><div id="__docusaurus_skipToContent_fallback" class="theme-layout-main main-wrapper mainWrapper_z2l0"><main><main class="container margin-vert--lg"><div style="text-align:center;margin-bottom:2rem"><img src="/health-check/img/theNodeForge.png" alt="The Node Forge Logo" width="150" height="150" style="border-radius:50%"><h1 style="margin-top:1rem;font-size:2rem">The Node Forge presents:</h1></div><div align="center"><header><h1 id="health-check">health-check</h1></header><p><a href="https://www.npmjs.com/package/@the-node-forge/health-check"><img src="https://img.shields.io/npm/v/@the-node-forge/health-check.svg" alt="npm"></a>
+<a href="https://github.com/The-Node-Forge/health-check/actions/workflows/ci.yaml"><img src="https://github.com/The-Node-Forge/health-check/actions/workflows/ci.yaml/badge.svg" alt="CI"></a>
+<a href="https://opensource.org/licenses/MIT"><img src="https://img.shields.io/badge/License-MIT-yellow.svg" alt="License: MIT"></a></p><p><a href="https://the-node-forge.github.io/health-check/">Documentation</a></p></div>
+<p>Health, liveness and readiness endpoints for Node services. Checks run in parallel
+with timeouts, failures are split into critical (<code>down</code>, 503) and non-critical
+(<code>degraded</code>, 200), and frequent probes don&#x27;t hammer your database.</p>
+<ul>
+<li><strong>Zero dependencies</strong>, ESM and CommonJS, full TypeScript types</li>
+<li><code>/health</code>, <code>/health/live</code> and <code>/health/ready</code> for Express, Fastify, Koa, Node
+<code>http</code> and Web <code>Request</code> (Next.js, Hono, Bun, Deno)</li>
+<li>Per-check timeouts with an <code>AbortSignal</code>, concurrent probes share one run, optional
+caching</li>
+<li>Readiness turns <code>down</code> while shutting down; pairs with
+<a href="https://www.npmjs.com/package/@the-node-forge/graceful-shutdown">graceful-shutdown</a></li>
+<li>Error messages hidden in production, since they can contain connection strings</li>
+</ul>
+<h2 id="installation">Installation</h2>
+<pre><code class="language-sh">npm install @the-node-forge/health-check
+</code></pre>
+<p>Requires Node.js 22 or later.</p>
+<h2 id="usage">Usage</h2>
+<pre><code class="language-ts">import express from &#x27;express&#x27;;
+import { createHealthCheck, httpCheck } from &#x27;@the-node-forge/health-check&#x27;;
+import { healthRoutes } from &#x27;@the-node-forge/health-check/node&#x27;;
+
+const health = createHealthCheck({
+  version: process.env.npm_package_version,
+  checks: {
+    db: () =&gt; pool.query(&#x27;select 1&#x27;),
+    payments: httpCheck(&#x27;https://payments.internal/health&#x27;),
+    cache: { check: () =&gt; redis.ping(), critical: false },
+  },
+});
+
+const app = express();
+app.use(healthRoutes(health));
+</code></pre>
+<p><code>GET /health</code> then returns:</p>
+<pre><code class="language-json">{
+  &quot;status&quot;: &quot;degraded&quot;,
+  &quot;checks&quot;: {
+    &quot;db&quot;: { &quot;status&quot;: &quot;up&quot;, &quot;critical&quot;: true, &quot;durationMs&quot;: 3 },
+    &quot;payments&quot;: {
+      &quot;status&quot;: &quot;up&quot;,
+      &quot;critical&quot;: true,
+      &quot;durationMs&quot;: 41,
+      &quot;details&quot;: { &quot;statusCode&quot;: 200 }
+    },
+    &quot;cache&quot;: {
+      &quot;status&quot;: &quot;down&quot;,
+      &quot;critical&quot;: false,
+      &quot;durationMs&quot;: 2001,
+      &quot;error&quot;: &quot;timed out after 2000ms&quot;
+    }
+  },
+  &quot;uptime&quot;: 5321,
+  &quot;timestamp&quot;: &quot;2026-12-13T20:00:00.000Z&quot;,
+  &quot;version&quot;: &quot;1.4.0&quot;
+}
+</code></pre>
+<h2 id="endpoints">Endpoints</h2>
+<table><thead><tr><th>Path</th><th>Runs checks</th><th>200 when</th><th>503 when</th></tr></thead><tbody><tr><td><code>/health</code></td><td>yes</td><td><code>up</code> or <code>degraded</code></td><td>a critical check fails</td></tr><tr><td><code>/health/live</code></td><td>no</td><td>the process can answer</td><td>never</td></tr><tr><td><code>/health/ready</code></td><td>yes</td><td><code>up</code> or <code>degraded</code></td><td>a critical check fails, or shutting down</td></tr></tbody></table>
+<p>All responses are JSON with <code>Cache-Control: no-store</code>, and <code>HEAD</code> is supported.
+Change the base path with <code>{ path: &#x27;/status&#x27; }</code>.</p>
+<p>For Kubernetes, point the liveness probe at <code>/health/live</code> and the readiness probe at
+<code>/health/ready</code>. Keeping dependency checks out of liveness stops a database outage
+from restarting every pod.</p>
+<h2 id="checks">Checks</h2>
+<p>A check is a function. It passes unless it throws, rejects or returns <code>false</code>.
+Anything else it returns (other than <code>true</code>) is reported as <code>details</code>.</p>
+<pre><code class="language-ts">checks: {
+  db: () =&gt; pool.query(&#x27;select 1&#x27;),
+  queue: async () =&gt; ({ waiting: await queue.count() }),
+  redis: () =&gt; redis.status === &#x27;ready&#x27;,
+  search: { check: (signal) =&gt; fetch(searchUrl, { signal }), critical: false, timeout: 500 },
+}
+</code></pre>
+<p>The <code>signal</code> is aborted when the check times out, so you can cancel the work.</p>
+<h3 id="recipes">Recipes</h3>
+<pre><code class="language-ts">// postgres (pg)
+db: () =&gt; pool.query(&#x27;select 1&#x27;),
+// mysql2
+db: () =&gt; pool.query(&#x27;select 1&#x27;),
+// prisma
+db: () =&gt; prisma.$queryRaw`select 1`,
+// mongoose
+mongo: () =&gt; mongoose.connection.db.admin().ping(),
+// ioredis / node-redis
+redis: () =&gt; redis.ping(),
+</code></pre>
+<h3 id="built-in-checks">Built-in checks</h3>
+<pre><code class="language-ts">import { httpCheck, tcpCheck } from &#x27;@the-node-forge/health-check&#x27;;
+
+checks: {
+  api: httpCheck(&#x27;https://api.internal/health&#x27;, { expectStatus: [200, 204] }),
+  smtp: tcpCheck(&#x27;smtp.internal&#x27;, 587),
+}
+</code></pre>
+<p><code>httpCheck</code> passes on any 2xx unless <code>expectStatus</code> is set, and accepts <code>method</code>,
+<code>headers</code> and a custom <code>fetch</code>. <code>tcpCheck</code> passes when the port accepts a connection.</p>
+<h2 id="options">Options</h2>
+<table><thead><tr><th>Option</th><th>Default</th><th>Description</th></tr></thead><tbody><tr><td><code>checks</code></td><td><code>{}</code></td><td>Named checks: a function, or <code>{ check, critical, timeout }</code>.</td></tr><tr><td><code>timeout</code></td><td><code>3000</code></td><td>Default per-check timeout in ms.</td></tr><tr><td><code>cacheTtl</code></td><td><code>0</code></td><td>Reuse a report for this many ms.</td></tr><tr><td><code>exposeErrors</code></td><td><code>NODE_ENV !== &#x27;production&#x27;</code></td><td>Include error messages. Timeouts are always shown.</td></tr><tr><td><code>version</code></td><td></td><td>Added to every report.</td></tr></tbody></table>
+<p>Concurrent requests always share a single run, even with <code>cacheTtl: 0</code>.</p>
+<h2 id="frameworks">Frameworks</h2>
+<pre><code class="language-ts">// node http or express
+import { healthRoutes, healthHandler } from &#x27;@the-node-forge/health-check/node&#x27;;
+app.use(healthRoutes(health));
+app.get(&#x27;/healthz&#x27;, healthHandler(health, &#x27;ready&#x27;));
+
+// fastify
+import { fastifyHealth } from &#x27;@the-node-forge/health-check/fastify&#x27;;
+app.register(fastifyHealth(health));
+
+// koa
+import { koaHealth } from &#x27;@the-node-forge/health-check/koa&#x27;;
+app.use(koaHealth(health));
+
+// next.js route handler: app/api/health/route.ts
+import { healthResponse } from &#x27;@the-node-forge/health-check/web&#x27;;
+export const GET = () =&gt; healthResponse(health, &#x27;ready&#x27;);
+
+// hono, bun, deno
+import { handleHealthRequest } from &#x27;@the-node-forge/health-check/web&#x27;;
+const res = await handleHealthRequest(health, request);
+if (res) return res;
+</code></pre>
+<h2 id="graceful-shutdown">Graceful shutdown</h2>
+<p>Call <code>health.markShuttingDown()</code> when shutdown starts so the load balancer stops
+sending traffic before connections are drained. With
+<a href="https://www.npmjs.com/package/@the-node-forge/graceful-shutdown">graceful-shutdown</a>:</p>
+<pre><code class="language-ts">createShutdown({
+  servers: [server],
+  beforeShutdown: () =&gt; health.markShuttingDown(),
+  delay: 5000,
+});
+</code></pre>
+<h2 id="api">API</h2>
+<ul>
+<li><code>createHealthCheck(options)</code> returns
+<code>{ run, live, ready, probe, markShuttingDown, shuttingDown, addCheck, removeCheck }</code></li>
+<li><code>run()</code> runs every check and returns the full report</li>
+<li><code>live()</code> returns <code>{ status: &#x27;up&#x27;, uptime, timestamp }</code> without running checks</li>
+<li><code>ready()</code> is <code>run()</code>, or <code>down</code> with <code>shuttingDown: true</code> after
+<code>markShuttingDown()</code></li>
+<li><code>probe(kind)</code> returns <code>{ statusCode, body }</code> for <code>&#x27;health&#x27; | &#x27;live&#x27; | &#x27;ready&#x27;</code></li>
+</ul>
+<h2 id="license">License</h2>
+<p>MIT</p></main></main></div><footer class="theme-layout-footer footer footer--dark"><div class="container container-fluid"><div class="row footer__links"><div class="theme-layout-footer-column col footer__col"><div class="footer__title">Docs</div><ul class="footer__items clean-list"><li class="footer__item"><a class="footer__link-item" href="/health-check/docs/intro">API</a></li></ul></div><div class="theme-layout-footer-column col footer__col"><div class="footer__title">Community</div><ul class="footer__items clean-list"><li class="footer__item"><a href="https://github.com/The-Node-Forge/health-check" target="_blank" rel="noopener noreferrer" class="footer__link-item">GitHub<svg width="13.5" height="13.5" aria-label="(opens in new tab)" class="iconExternalLink_nPIU"><use href="#theme-svg-external-link"></use></svg></a></li></ul></div></div><div class="footer__bottom text--center"><div class="footer__copyright">Copyright © 2026 The Node Forge. Built with Docusaurus.</div></div></div></footer></div>
+</body>
+</html>
