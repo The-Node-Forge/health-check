@@ -1,22 +1,60 @@
 ---
 title: Usage
-description: Basic example and config.
+description: Examples.
 sidebar_position: 3
 ---
 
-### Basic Example
+### Define checks
 
-```js
-const pkg = require('package-name');
-pkg.doSomething();
+```ts
+import { createHealthCheck, httpCheck } from '@the-node-forge/health-check';
+
+const health = createHealthCheck({
+  checks: {
+    db: () => pool.query('select 1'),
+    payments: httpCheck('https://payments.internal/health'),
+    cache: { check: () => redis.ping(), critical: false },
+  },
+});
 ```
 
-### Configuration
+### Express / Node http
 
-```json
-{
-  "option": "value"
-}
+```ts
+import { healthRoutes } from '@the-node-forge/health-check/node';
+
+app.use(healthRoutes(health));
 ```
 
-For API details, see [API_REFERENCE.md](API_REFERENCE.md).
+### Fastify
+
+```ts
+import { fastifyHealth } from '@the-node-forge/health-check/fastify';
+
+app.register(fastifyHealth(health));
+```
+
+### Koa
+
+```ts
+import { koaHealth } from '@the-node-forge/health-check/koa';
+
+app.use(koaHealth(health));
+```
+
+### Next.js
+
+```ts
+import { healthResponse } from '@the-node-forge/health-check/web';
+
+export const GET = () => healthResponse(health, 'ready');
+```
+
+### Kubernetes
+
+```yaml
+livenessProbe:
+  httpGet: { path: /health/live, port: 3000 }
+readinessProbe:
+  httpGet: { path: /health/ready, port: 3000 }
+```
