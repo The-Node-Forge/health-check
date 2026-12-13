@@ -1,8 +1,7 @@
 {
-  "name": "@the-node-forge/my-npm-package",
-  "version": "1.0.0",
-  "private": true,
-  "description": "A fully-configured TypeScript NPM package template with built-in CI/CD, automated tests, ESLint, Prettier, and Docusaurus documentation. Get started quickly with best practices for package development",
+  "name": "@the-node-forge/health-check",
+  "version": "0.1.0",
+  "description": "Health, liveness and readiness endpoints with timeouts, caching and critical vs non-critical checks, for Express, Fastify, Koa and Web Request. Zero dependencies.",
   "type": "module",
   "exports": {
     ".": {
@@ -43,16 +42,27 @@
   },
   "repository": {
     "type": "git",
-    "url": "git+https://github.com/The-Node-Forge/npm-template.git"
+    "url": "git+https://github.com/The-Node-Forge/health-check.git"
   },
   "keywords": [
+    "health",
+    "healthcheck",
+    "health-check",
+    "liveness",
+    "readiness",
+    "probe",
+    "kubernetes",
+    "k8s",
+    "monitoring",
     "express",
-    "typescript",
-    "npm-package"
+    "fastify",
+    "koa",
+    "nextjs",
+    "typescript"
   ],
   "author": {
-    "name": "your name",
-    "url": "https://github.com/your-name"
+    "name": "Lanny MacMillan",
+    "url": "https://github.com/Lanny-MacMillan"
   },
   "license": "MIT",
   "engines": {
@@ -81,5 +91,9 @@
     "typedoc": "^0.28.20",
     "typedoc-plugin-markdown": "^4.14.1",
     "typescript": "^5.9.3"
+  },
+  "homepage": "https://the-node-forge.github.io/health-check/",
+  "bugs": {
+    "url": "https://github.com/The-Node-Forge/health-check/issues"
   }
 }
