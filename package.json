@@ -14,11 +14,67 @@
         "default": "./dist/cjs/index.js"
       }
     },
+    "./node": {
+      "import": {
+        "types": "./dist/esm/middleware/node.d.ts",
+        "default": "./dist/esm/middleware/node.js"
+      },
+      "require": {
+        "types": "./dist/cjs/middleware/node.d.ts",
+        "default": "./dist/cjs/middleware/node.js"
+      }
+    },
+    "./fastify": {
+      "import": {
+        "types": "./dist/esm/middleware/fastify.d.ts",
+        "default": "./dist/esm/middleware/fastify.js"
+      },
+      "require": {
+        "types": "./dist/cjs/middleware/fastify.d.ts",
+        "default": "./dist/cjs/middleware/fastify.js"
+      }
+    },
+    "./koa": {
+      "import": {
+        "types": "./dist/esm/middleware/koa.d.ts",
+        "default": "./dist/esm/middleware/koa.js"
+      },
+      "require": {
+        "types": "./dist/cjs/middleware/koa.d.ts",
+        "default": "./dist/cjs/middleware/koa.js"
+      }
+    },
+    "./web": {
+      "import": {
+        "types": "./dist/esm/middleware/web.d.ts",
+        "default": "./dist/esm/middleware/web.js"
+      },
+      "require": {
+        "types": "./dist/cjs/middleware/web.d.ts",
+        "default": "./dist/cjs/middleware/web.js"
+      }
+    },
     "./package.json": "./package.json"
   },
   "main": "./dist/cjs/index.js",
   "module": "./dist/esm/index.js",
   "types": "./dist/cjs/index.d.ts",
+  "typesVersions": {
+    "*": {
+      "node": [
+        "./dist/cjs/middleware/node.d.ts"
+      ],
+      "fastify": [
+        "./dist/cjs/middleware/fastify.d.ts"
+      ],
+      "koa": [
+        "./dist/cjs/middleware/koa.d.ts"
+      ],
+      "web": [
+        "./dist/cjs/middleware/web.d.ts"
+      ]
+    }
+  },
   "scripts": {
     "test": "jest",
     "test:watch": "jest --watch",
@@ -34,7 +90,7 @@
     "build:esm": "tsc -p tsconfig.esm.json",
     "build:cjs": "tsc -p tsconfig.cjs.json && echo '{\"type\":\"commonjs\"}' > dist/cjs/package.json",
     "test:package": "npm run build && node scripts/verify-tarball.mjs",
-    "docs:generate": "typedoc --plugin typedoc-plugin-markdown --out docs/api src/index.ts",
+    "docs:generate": "typedoc --plugin typedoc-plugin-markdown --out docs/api src/index.ts src/middleware/node.ts src/middleware/fastify.ts src/middleware/koa.ts src/middleware/web.ts",
     "docs:build": "npm run docs:generate && cd docs && npm run build",
     "docs:start": "npm run docs:generate && cd docs && npm start",
     "docs:clean": "rm -rf docs/build && npm run docs:generate && npm run docs:build",

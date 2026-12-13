@@ -102,7 +102,13 @@ const config: Config = {
     [
       'docusaurus-plugin-typedoc',
       {
-        entryPoints: ['../src/index.ts'],
+        entryPoints: [
+          '../src/index.ts',
+          '../src/middleware/node.ts',
+          '../src/middleware/fastify.ts',
+          '../src/middleware/koa.ts',
+          '../src/middleware/web.ts',
+        ],
         tsconfig: '../tsconfig.json',
         out: 'docs/api',
         includeVersion: true,
